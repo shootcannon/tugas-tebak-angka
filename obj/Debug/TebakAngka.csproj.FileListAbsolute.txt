@@ -1,0 +1,7 @@
+C:\Users\USER\Documents\Nugas\TebakAngka\bin\Debug\TebakAngka.exe.config
+C:\Users\USER\Documents\Nugas\TebakAngka\bin\Debug\TebakAngka.exe
+C:\Users\USER\Documents\Nugas\TebakAngka\bin\Debug\TebakAngka.pdb
+C:\Users\USER\Documents\Nugas\TebakAngka\obj\Debug\TebakAngka.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\Nugas\TebakAngka\obj\Debug\TebakAngka.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\Nugas\TebakAngka\obj\Debug\TebakAngka.exe
+C:\Users\USER\Documents\Nugas\TebakAngka\obj\Debug\TebakAngka.pdb
